@@ -33,6 +33,7 @@ I'm a passionate software engineer 🇮🇹🇦🇷 with strong expertise in mod
 - **DevOps, CI/CD & Cloud Infrastructure:**  
   ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
   ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+  ![Terraform](https://img.shields.io/badge/-Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white)
   ![NGINX](https://img.shields.io/badge/-NGINX-009639?style=flat-square&logo=nginx&logoColor=white)
   ![Traefik](https://img.shields.io/badge/-Traefik-24A1C1?style=flat-square&logo=traefik&logoColor=white)
   ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
