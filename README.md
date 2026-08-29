@@ -20,18 +20,31 @@ I'm a passionate software engineer 🇮🇹🇦🇷 with strong expertise in mod
   ![Laravel](https://img.shields.io/badge/-Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
   ![Symfony](https://img.shields.io/badge/-Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
   ![Gin](https://img.shields.io/badge/-Gin-00ADD8?style=flat-square&logo=go&logoColor=white)
+  ![Fiber](https://img.shields.io/badge/-Fiber-00ADD8?style=flat-square&logo=go&logoColor=white)
+  ![Echo](https://img.shields.io/badge/-Echo-00ADD8?style=flat-square&logo=go&logoColor=white)
   ![NestJS](https://img.shields.io/badge/-NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white)
   ![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=next.js&logoColor=white)
   ![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
   ![Vue.js](https://img.shields.io/badge/-Vue.js-4FC08D?style=flat-square&logo=vue.js&logoColor=white)
   ![Angular](https://img.shields.io/badge/-Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+  ![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+  ![Swagger](https://img.shields.io/badge/-Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 
-- **Message Brokers:**  
-  ![Kafka](https://img.shields.io/badge/-Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-  ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-  ![MQTT](https://img.shields.io/badge/-MQTT-660066?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjNjYwMDY2IiByeD0iMyIvPjwvc3ZnPg==&logoColor=white)
-  
-- **Databases:**  
+- **DevOps, CI/CD & Cloud Infrastructure:**  
+  ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+  ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+  ![NGINX](https://img.shields.io/badge/-NGINX-009639?style=flat-square&logo=nginx&logoColor=white)
+  ![Traefik](https://img.shields.io/badge/-Traefik-24A1C1?style=flat-square&logo=traefik&logoColor=white)
+  ![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+  ![GitLab CI/CD](https://img.shields.io/badge/-GitLab%20CI%2FCD-FC6D26?style=flat-square&logo=gitlab&logoColor=white)
+  ![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
+
+- **Monitoring & Observability:**  
+  ![Prometheus](https://img.shields.io/badge/-Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
+  ![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
+  ![cAdvisor](https://img.shields.io/badge/-cAdvisor-43853D?style=flat-square&logo=google&logoColor=white)
+
+- **Databases & Caching:**  
   ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
   ![NoSQL](https://img.shields.io/badge/-NoSQL-4DB33D?style=flat-square&logo=mongodb&logoColor=white)
   ![MySQL](https://img.shields.io/badge/-MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
@@ -39,9 +52,23 @@ I'm a passionate software engineer 🇮🇹🇦🇷 with strong expertise in mod
   ![SQL Server](https://img.shields.io/badge/-SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white)
   ![SQLite](https://img.shields.io/badge/-SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
   ![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+  ![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
+  ![Dragonfly](https://img.shields.io/badge/-Dragonfly-000000?style=flat-square&logoColor=white)
+
+- **Message Brokers:**  
+  ![Kafka](https://img.shields.io/badge/-Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
+  ![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
+  ![MQTT](https://img.shields.io/badge/-MQTT-660066?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyMCIgaGVpZ2h0PSIyMCI+PHJlY3Qgd2lkdGg9IjIwIiBoZWlnaHQ9IjIwIiBmaWxsPSIjNjYwMDY2IiByeD0iMyIvPjwvc3ZnPg==&logoColor=white)
+  ![Google Pub/Sub](https://img.shields.io/badge/-Google%20Pub%2FSub-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+
+- **APIs & Communication:**  
+  ![REST API](https://img.shields.io/badge/-REST%20API-005571?style=flat-square&logoColor=white)
+  ![HTTP](https://img.shields.io/badge/-HTTP-005571?style=flat-square&logoColor=white)
+  ![WebSockets](https://img.shields.io/badge/-WebSockets-010101?style=flat-square&logoColor=white)
+  ![gRPC](https://img.shields.io/badge/-gRPC-244C5A?style=flat-square&logo=grpc&logoColor=white)
 
 - **Architecture & Systems:**  
-  🧩 Microservices &nbsp; | &nbsp; ⚡ Real-time Systems &nbsp; | &nbsp; 💳 Payment Systems &nbsp; | &nbsp; 🌍 Geospatial Systems &nbsp; | &nbsp; 🛰️ Drone Integrations &nbsp; | &nbsp; RESTful APIs
+  🧩 Microservices &nbsp; | &nbsp; 🔄 CI/CD Pipelines &nbsp; | &nbsp; ⚡ Real-time Systems &nbsp; | &nbsp; 💳 Payment Systems &nbsp; | &nbsp; 🌍 Geospatial Systems &nbsp; | &nbsp; 🛰️ Drone Integrations
 
 ---
 
