@@ -81,7 +81,7 @@ I'm a passionate software engineer 🇮🇹🇦🇷 with strong expertise in mod
   ![KrakenD](https://img.shields.io/badge/-KrakenD-00AEEF?style=flat-square&logoColor=white)
 
 - **Architecture & Systems:**  
-  🧩 Microservices &nbsp; | &nbsp; 🔄 CI/CD Pipelines &nbsp; | &nbsp; ⚡ Real-time Systems &nbsp; | &nbsp; 💳 Payment Systems &nbsp; | &nbsp; 🌍 Geospatial Systems &nbsp; | &nbsp; 🛰️ Drone Integrations
+  🧩 Microservices &nbsp; | &nbsp; 🔄 CI/CD Pipelines &nbsp; | &nbsp; ⚡ Real-time Systems &nbsp; | &nbsp; 🏢 Multi-Tenant Architectures &nbsp; | &nbsp; 🔗 Event-Driven Architectures &nbsp; | &nbsp; 💳 Payment Systems &nbsp; | &nbsp; 🌍 Geospatial Systems &nbsp; | &nbsp; 🛰️ Drone Integrations &nbsp; | &nbsp; 🏭 Industrial Machinery Integrations &nbsp; | &nbsp; 📡 IoT Systems &nbsp; | &nbsp; ☢️ Nuclear Industry Software
 
 ---
 
